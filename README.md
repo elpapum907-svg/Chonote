@@ -1,4 +1,4 @@
-# chrononote_new
+# chronote_new
 
 A new Flutter project.
 
